@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Laporan & aset laporan
+*.docx
+screenshots/
+generate_report.py
+_build.py
+
+# ERD (untuk studi pribadi)
+templates/erd.html
+
+# Log
+*.log
+server.log
+
+# OS
+.DS_Store
+Thumbs.db
